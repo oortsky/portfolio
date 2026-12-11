@@ -285,32 +285,32 @@
   },
   "seo": {
     "home": {
-      "title": "Portfolio — OORTSKY (Bayu Aprio Pamungkas) | Full-Stack Developer",
-      "description": "Full-Stack Developer specializing in modern web applications, user interfaces, AI-powered solutions, and digital product development."
+      "title": "OORTSKY — Full-Stack Developer",
+      "description": "Portfolio of Bayu Aprio Pamungkas as a Full-Stack Developer."
     },
     "about": {
-      "title": "About | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Learn more about Bayu Aprio Pamungkas (OORTSKY), a Full-Stack Developer focused on building scalable applications, digital products, and AI-powered solutions."
+      "title": "About — OORTSKY",
+      "description": "Learn about Bayu Aprio Pamungkas, his background, skills, and approach to software development."
     },
     "projects": {
-      "title": "Projects | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Explore a collection of software projects, experiments, and products built using modern technologies and engineering best practices."
+      "title": "Projects — OORTSKY",
+      "description": "Explore software projects, experiments, and digital products built with modern technologies."
     },
     "project": {
-      "title": "Projects | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Discover project details, technologies, challenges, and solutions behind each product."
+      "title": "Project Details — OORTSKY",
+      "description": "Explore the technologies, challenges, and solutions behind this project."
     },
     "blog": {
-      "title": "Blog | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Thoughts, tutorials, technical insights, and lessons learned about software engineering, web development, AI, and entrepreneurship."
+      "title": "Blog — OORTSKY",
+      "description": "Insights, tutorials, and ideas on software development, AI, technology, and entrepreneurship."
     },
     "post": {
-      "title": "Blog | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Read articles, tutorials, and insights about software development, AI, technology, and entrepreneurship."
+      "title": "Article — OORTSKY",
+      "description": "Read insights and ideas on software development, AI, technology, and entrepreneurship."
     },
     "contact": {
-      "title": "Contact | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Get in touch with OORTSKY for collaborations, freelance projects, consulting, or professional opportunities."
+      "title": "Contact — OORTSKY",
+      "description": "Get in touch for collaborations, freelance projects, and professional opportunities."
     }
   }
 }

@@ -295,32 +295,32 @@
   },
   "seo": {
     "home": {
-      "title": "Portfolio — OORTSKY (Bayu Aprio Pamungkas) | Full-Stack Developer",
-      "description": "Full-Stack Developer yang berfokus pada pengembangan aplikasi web modern, antarmuka pengguna, solusi AI, dan produk digital."
+      "title": "OORTSKY — Full-Stack Developer",
+      "description": "Portofolio Bayu Aprio Pamungkas sebagai Full-Stack Developer."
     },
     "about": {
-      "title": "Tentang | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Pelajari lebih lanjut tentang Bayu Aprio Pamungkas (OORTSKY), seorang Full-Stack Developer yang berfokus pada aplikasi skalabel, produk digital, dan solusi berbasis AI."
+      "title": "Tentang — OORTSKY",
+      "description": "Kenali Bayu Aprio Pamungkas, latar belakang, keahlian, dan pendekatannya dalam pengembangan perangkat lunak."
     },
     "projects": {
-      "title": "Proyek | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Jelajahi berbagai proyek perangkat lunak, eksperimen, dan produk yang dibangun menggunakan teknologi modern dan praktik terbaik rekayasa perangkat lunak."
+      "title": "Proyek — OORTSKY",
+      "description": "Jelajahi proyek perangkat lunak, eksperimen, dan produk digital yang dibangun dengan teknologi modern."
     },
     "project": {
-      "title": "Proyek | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Lihat detail proyek, teknologi yang digunakan, tantangan yang dihadapi, dan solusi yang diterapkan."
+      "title": "Detail Proyek — OORTSKY",
+      "description": "Kenali teknologi, tantangan, dan solusi di balik proyek ini."
     },
     "blog": {
-      "title": "Blog | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Artikel, tutorial, dan wawasan seputar pengembangan perangkat lunak, AI, teknologi web, dan kewirausahaan."
+      "title": "Blog — OORTSKY",
+      "description": "Wawasan, tutorial, dan gagasan seputar pengembangan perangkat lunak, AI, teknologi, dan kewirausahaan."
     },
     "post": {
-      "title": "Blog | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Baca artikel, tutorial, dan wawasan mengenai pengembangan perangkat lunak, AI, teknologi, dan kewirausahaan."
+      "title": "Artikel — OORTSKY",
+      "description": "Baca wawasan dan gagasan seputar pengembangan perangkat lunak, AI, teknologi, dan kewirausahaan."
     },
     "contact": {
-      "title": "Kontak | OORTSKY (Bayu Aprio Pamungkas)",
-      "description": "Hubungi OORTSKY untuk kolaborasi, proyek freelance, konsultasi, atau peluang profesional."
+      "title": "Kontak — OORTSKY",
+      "description": "Hubungi untuk kolaborasi, proyek freelance, dan peluang profesional."
     }
   }
 }

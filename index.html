@@ -2,18 +2,33 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Portfolio — OORTSKY (Bayu Aprio Pamungkas) | Full-Stack Developer
-    </title>
+
+    <title>OORTSKY — Full-Stack Developer</title>
     <meta
       name="description"
-      content="Full-Stack Developer specializing in modern web applications, user interfaces, AI-powered solutions, and digital product development."
-    />
+      content="Portfolio of Bayu Aprio Pamungkas as a Full-Stack Developer" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://oortsky.vercel.app/" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="%VITE_SITE_URL%/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="OORTSKY" />
+
+    <!-- Google Site Name -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "OORTSKY",
+        "alternateName": "OORTSKY Portfolio",
+        "url": "%VITE_SITE_URL%/"
+      }
+    </script>
   </head>
+
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>

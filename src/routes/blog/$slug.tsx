@@ -1,10 +1,11 @@
-import { createFileRoute, notFound } from "@tanstack/react-router";
-import { posts } from "@velite";
-import { m } from "@/paraglide/messages.js";
+import { createFileRoute, notFound } from '@tanstack/react-router';
+import { posts } from '@velite';
+import { m } from '@/paraglide/messages.js';
 
-import { ContentDetail } from "@/components/content/content-detail";
+import { ContentDetail } from '@/components/content/content-detail';
+import { canonical } from '@/lib/seo';
 
-export const Route = createFileRoute("/blog/$slug")({
+export const Route = createFileRoute('/blog/$slug')({
   loader: ({ params }) => {
     const post = posts.find(post => post.slug === params.slug);
 
@@ -18,48 +19,50 @@ export const Route = createFileRoute("/blog/$slug")({
   head: ({ loaderData }) => ({
     meta: [
       {
-        title: `${loaderData?.post.title} | ${m["seo.blog.title"]()}`
+        title: `${loaderData?.post.title} | ${m['seo.blog.title']()}`
       },
       {
-        name: "description",
+        name: 'description',
         content:
           loaderData?.post.description ??
           loaderData?.post.excerpt ??
-          m["seo.post.description"]()
+          m['seo.post.description']()
       },
 
       {
-        property: "og:title",
-        content: `${loaderData?.post.title} | ${m["seo.blog.title"]()}`
+        property: 'og:title',
+        content: `${loaderData?.post.title} | ${m['seo.blog.title']()}`
       },
       {
-        property: "og:description",
+        property: 'og:description',
         content:
           loaderData?.post.description ??
           loaderData?.post.excerpt ??
-          m["seo.post.description"]()
+          m['seo.post.description']()
       },
       {
-        property: "og:type",
-        content: "article"
+        property: 'og:type',
+        content: 'article'
       },
 
       {
-        name: "twitter:card",
-        content: "summary_large_image"
+        name: 'twitter:card',
+        content: 'summary_large_image'
       },
       {
-        name: "twitter:title",
-        content: `${loaderData?.post.title} | ${m["seo.blog.title"]()}`
+        name: 'twitter:title',
+        content: `${loaderData?.post.title} | ${m['seo.blog.title']()}`
       },
       {
-        name: "twitter:description",
+        name: 'twitter:description',
         content:
           loaderData?.post.description ??
           loaderData?.post.excerpt ??
-          m["seo.post.description"]()
+          m['seo.post.description']()
       }
-    ]
+    ],
+
+    links: loaderData?.post ? [canonical(`/blog/${loaderData.post.slug}`)] : []
   }),
 
   component: BlogDetail
@@ -70,39 +73,39 @@ function BlogDetail() {
 
   return (
     <ContentDetail
-      backHref="/blog"
-      backLabel={m["blog_detail.back"]()}
+      backHref='/blog'
+      backLabel={m['blog_detail.back']()}
       cover={post.cover?.src}
       title={post.title}
       description={post.description}
       content={post.content}
       meta={
-        <div className="flex flex-wrap gap-4 text-sm text-muted-foreground">
+        <div className='flex flex-wrap gap-4 text-sm text-muted-foreground'>
           <span>
-            {new Date(post.date).toLocaleDateString("en-US", {
-              day: "numeric",
-              month: "long",
-              year: "numeric"
+            {new Date(post.date).toLocaleDateString('en-US', {
+              day: 'numeric',
+              month: 'long',
+              year: 'numeric'
             })}
-          </span>{" "}
-          •{" "}
+          </span>{' '}
+          •{' '}
           <span>
-            {m["blog_detail.reading_time"]({
+            {m['blog_detail.reading_time']({
               minutes: String(post.metadata.readingTime)
             })}
-          </span>{" "}
-          •{" "}
+          </span>{' '}
+          •{' '}
           <span>
-            {m["blog_detail.word_count"]({
+            {m['blog_detail.word_count']({
               count: String(post.metadata.wordCount)
             })}
           </span>
         </div>
       }
       badges={
-        <div className="flex flex-wrap gap-2">
+        <div className='flex flex-wrap gap-2'>
           {post.tags.map(tag => (
-            <span key={tag} className="rounded-md bg-muted px-2 py-1 text-xs">
+            <span key={tag} className='rounded-md bg-muted px-2 py-1 text-xs'>
               {tag}
             </span>
           ))}

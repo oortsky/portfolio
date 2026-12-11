@@ -1,4 +1,5 @@
 export const SITE = {
-  defaultTheme: "dark",
-  globalFont: "font-sans"
+  url: import.meta.env.VITE_SITE_URL,
+  defaultTheme: 'dark',
+  globalFont: 'font-sans'
 } as const;
